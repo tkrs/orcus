@@ -2,7 +2,7 @@ import sbt._
 
 object Dependencies {
   val V = new {
-    val scala2 = "2.13.17"
+    val scala2 = "2.13.18"
     val scala3 = "3.10.1"
 
     val kindProjector = "0.13.2"
