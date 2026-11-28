@@ -3,22 +3,22 @@ import sbt._
 object Dependencies {
   val V = new {
     val scala2 = "2.13.17"
-    val scala3 = "3.7.4"
+    val scala3 = "3.10.1"
 
     val kindProjector = "0.13.2"
 
     val cats          = "2.13.0"
     val catsEffect    = "3.7.0"
     val shapeless     = "2.3.13"
-    val shapeless3    = "3.5.0"
-    val scalatest     = "3.2.19"
+    val shapeless3    = "3.6.0"
+    val scalatest     = "3.2.20"
     val scalatestplus = new {
       val scalacheck = "3.2.17.0"
-      val mockito    = "3.2.15.0"
+      val mockito    = "3.2.18.0"
     }
 
-    val bigtable         = "2.67.1"
-    val logback          = "1.5.21"
+    val bigtable         = "2.89.0"
+    val logback          = "1.5.38"
     val scalaLogging     = "3.9.6"
     val scalaJava8Compat = "1.0.2"
   }
@@ -34,7 +34,7 @@ object Dependencies {
 
   lazy val Scalatest  = "org.scalatest"     %% "scalatest"       % V.scalatest
   lazy val Scalacheck = "org.scalatestplus" %% "scalacheck-1-17" % V.scalatestplus.scalacheck
-  lazy val Mockito    = "org.scalatestplus" %% "mockito-4-6"     % V.scalatestplus.mockito
+  lazy val Mockito    = "org.scalatestplus" %% "mockito-4-11"    % V.scalatestplus.mockito
 
   lazy val TestDeps = Seq(Scalatest, Scalacheck, Mockito).map(_ % Test)
 }
