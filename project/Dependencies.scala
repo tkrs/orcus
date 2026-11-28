@@ -8,7 +8,7 @@ object Dependencies {
     val kindProjector = "0.13.2"
 
     val cats          = "2.13.0"
-    val catsEffect    = "3.6.3"
+    val catsEffect    = "3.6.4"
     val shapeless     = "2.3.13"
     val shapeless3    = "3.5.0"
     val scalatest     = "3.2.19"
@@ -17,7 +17,7 @@ object Dependencies {
       val mockito    = "3.2.15.0"
     }
 
-    val bigtable         = "2.75.0"
+    val bigtable         = "2.89.0"
     val logback          = "1.5.32"
     val scalaLogging     = "3.9.6"
     val scalaJava8Compat = "1.0.2"
