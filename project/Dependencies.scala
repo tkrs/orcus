@@ -17,7 +17,7 @@ object Dependencies {
       val mockito    = "3.2.18.0"
     }
 
-    val bigtable         = "2.89.0"
+    val bigtable         = "2.90.0"
     val logback          = "1.5.38"
     val scalaLogging     = "3.9.6"
     val scalaJava8Compat = "1.0.2"
