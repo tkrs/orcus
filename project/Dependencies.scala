@@ -19,7 +19,7 @@ object Dependencies {
 
     val bigtable         = "2.89.0"
     val logback          = "1.5.38"
-    val scalaLogging     = "3.9.6"
+    val scalaLogging     = "4.0.0"
     val scalaJava8Compat = "1.0.2"
   }
 
